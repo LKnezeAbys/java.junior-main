@@ -1,0 +1,3 @@
+//This is used for initalizing data from database for port 8080
+POST http://localhost:8080/init-data/
+Authorization: Basic dXNlcjpwYXNzd29yZA==
