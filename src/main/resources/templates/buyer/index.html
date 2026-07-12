@@ -9,10 +9,9 @@
           crossorigin="anonymous">
 </head>
 <body>
-<div class="container my-2" align="center">
+<div class="container buyer" align="center">
 
     <h3>Buyer List</h3>
-    <div th:if="${message}" class="alert alert-warning" th:text="${message}"></div>     <!--used to display error if data is not initialized-->
     <a th:href="@{/buyer/addnew}" class="btn btn-primary btn-sm mb-3" >Add buyer</a>
     <table style="width:80%" border="1"
            class = "table table-striped table-responsive-md">

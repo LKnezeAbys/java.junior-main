@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+          integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO"
+          crossorigin="anonymous">
+</head>
+<body>
+<div class="container orders" align="center">
+    <h3>Orders</h3>
+    <table border="1" class="table">
+        <tr>
+            <th>Customer name</th>
+            <th>Order status</th>
+            <th>Address</th>
+            <th>Contact</th>
+            <th>Note</th>
+            <th>Summary</th>
+            <th>Payment sum</th>
+            <th>Payment</th>
+            <th>Time of order</th>
+        </tr>
+        <tbody>
+        <tr th:each="order:${orderList}">
+            <td th:text="${order.orderStatus}"></td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
